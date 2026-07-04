@@ -1,0 +1,5 @@
+@import "tailwindcss";
+/* @tailwind components; */
+@theme {
+  --color-brand-blue: #1e40af; /* Agar koi apni marzi ka color rakhna ho */
+}
